@@ -5,7 +5,7 @@
 <img src="./stack.svg" width="100%" alt="Tech stack: React, Next.js, TypeScript, JavaScript, HTML, CSS, Sass, Tailwind, Electron; C#, .NET, Express, SQL Server, SQLite, Supabase; Azure, Azure DevOps, Cloudflare, Railway, Playwright, Vite, Git, Figma; Claude and agent-driven development (ADLC)" />
 
 <p>
-  <a href="https://www.jorgeruanova.com"><img src="./card-portfolio.svg" width="32.5%" alt="Portfolio: jorgeruanova.com — my work and my path" /></a>
+  <a href="https://www.jorgeruanova.com"><img src="./card-site.svg" width="32.5%" alt="Portfolio: jorgeruanova.com — my work and my path" /></a>
   <a href="https://www.jorgeruanova.com/services"><img src="./card-services.svg" width="32.5%" alt="Services: let's build your next project" /></a>
   <a href="https://www.linkedin.com/in/ruanovajorge/"><img src="./card-linkedin.svg" width="32.5%" alt="LinkedIn: let's connect" /></a>
 </p>
