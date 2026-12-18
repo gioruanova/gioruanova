@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Tech stack: Frontend — React, Next.js, TypeScript, JavaScript, HTML, CSS, Sass, Tailwind CSS, Electron. Backend and data — C#, .NET, Express, SQL Server, SQLite, Supabase. Cloud, testing and tools — Azure, Azure DevOps, Cloudflare, Railway, Playwright, Vite, Git, Figma. AI — Claude, agentic workflows (ADLC).">
+  <title>Tech stack</title>
+  <defs>
+    <style>
+      @font-face { font-family: 'Martian Mono'; font-weight: 400; src: url(data:font/woff2;base64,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) format('woff2'); }
+      .mono { font-family: 'Martian Mono', ui-monospace, 'SFMono-Regular', Consolas, monospace; }
+      .label { font-size: 11px; fill: #f0b25e; letter-spacing: 2.5px; }
+      .item { font-size: 13px; fill: #d8e0e8; }
+      .sep { fill: #3a4552; }
+      .head { font-size: 10px; fill: #4c5866; letter-spacing: 2px; }
+      .orbit { stroke-dasharray: 2 10; animation: orbit 14s linear infinite; }
+      @keyframes orbit { to { stroke-dashoffset: -240 } }
+      @media (prefers-reduced-motion: reduce) { .orbit { animation: none; } }
+    </style>
+    <radialGradient id="bg" cx="100%" cy="0%" r="90%">
+      <stop offset="0" stop-color="#16120e" />
+      <stop offset="1" stop-color="#05070b" />
+    </radialGradient>
+    <clipPath id="frame"><rect width="1200" height="250" rx="14" /></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="250" fill="url(#bg)" />
+    <!-- órbita que cruza la tarjeta: eco del disco del banner -->
+    <ellipse cx="1120" cy="-10" rx="260" ry="70" fill="none" stroke="#f0b25e" stroke-opacity=".35" class="orbit" />
+
+    <g class="mono">
+      <text x="64" y="44" class="head">// STACK</text>
+
+      <text x="64" y="88" class="label">FRONTEND</text>
+      <text x="300" y="88" class="item">React <tspan class="sep">·</tspan> Next.js <tspan class="sep">·</tspan> TypeScript <tspan class="sep">·</tspan> JavaScript <tspan class="sep">·</tspan> HTML <tspan class="sep">·</tspan> CSS <tspan class="sep">·</tspan> Sass <tspan class="sep">·</tspan> Tailwind <tspan class="sep">·</tspan> Electron</text>
+
+      <text x="64" y="128" class="label">BACKEND &amp; DATA</text>
+      <text x="300" y="128" class="item">C# <tspan class="sep">·</tspan> .NET <tspan class="sep">·</tspan> Express <tspan class="sep">·</tspan> SQL Server <tspan class="sep">·</tspan> SQLite <tspan class="sep">·</tspan> Supabase</text>
+
+      <text x="64" y="168" class="label">CLOUD &amp; TOOLS</text>
+      <text x="300" y="168" class="item">Azure <tspan class="sep">·</tspan> Azure DevOps <tspan class="sep">·</tspan> Cloudflare <tspan class="sep">·</tspan> Railway <tspan class="sep">·</tspan> Playwright <tspan class="sep">·</tspan> Vite <tspan class="sep">·</tspan> Git <tspan class="sep">·</tspan> Figma</text>
+
+      <text x="64" y="208" class="label">AI</text>
+      <text x="300" y="208" class="item">Claude <tspan class="sep">·</tspan> agent-driven development (ADLC) <tspan class="sep">·</tspan> AI-assisted testing</text>
+    </g>
+  </g>
+</svg>
