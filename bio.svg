@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="About me. From operations to code. I'm a software developer and systems analyst from Buenos Aires. Before writing code, I spent 15 years in operations, business intelligence and process automation, finding manual work and turning it into systems. That path taught me to understand the business behind the code, communicate clearly and own the outcome. Today I build web products end to end, from interfaces to APIs and data flows, and I'm exploring how AI is changing the way we build software. Understand first: the business before the code. Build end to end: interfaces, APIs and data. Automate the rest: agent-driven workflows and testing.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="About me. From operations to code. I'm a software developer and systems analyst from Buenos Aires. Before writing code, I spent 15 years in operations, business intelligence and process automation, finding manual work and turning it into systems. That path taught me to understand the business behind the code, communicate clearly and own the outcome. Today I build software end to end, from user interfaces to APIs, data flows and automation, and I'm exploring how AI is changing the way we build software. Understand first: the business before the code. Build end to end: interfaces, APIs and data. Automate the rest: agent-driven workflows and testing.">
   <title>About me</title>
   <defs>
     <style>
@@ -41,8 +41,8 @@
       <text x="64" y="164">code, I spent 15 years in operations, business intelligence and process automation,</text>
       <text x="64" y="188">finding manual work and turning it into systems. That path taught me to understand</text>
       <text x="64" y="212">the business behind the code, communicate clearly and own the outcome.</text>
-      <text x="64" y="248">Today I build web products end to end, from interfaces to APIs and data flows, and</text>
-      <text x="64" y="272">I'm exploring how AI is changing the way we build software.</text>
+      <text x="64" y="248">Today I build software end to end, from user interfaces to APIs, data flows and</text>
+      <text x="64" y="272">automation, and I'm exploring how AI is changing the way we build software.</text>
     </g>
 
     <!-- separador con un pulso que lo recorre -->
