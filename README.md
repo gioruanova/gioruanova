@@ -4,14 +4,12 @@
 
 <img src="./stack.svg" width="100%" alt="Tech stack: React, Next.js, TypeScript, JavaScript, HTML, CSS, Sass, Tailwind, Electron; C#, .NET, Express, SQL Server, SQLite, Supabase; Azure, Azure DevOps, Cloudflare, Railway, Playwright, Vite, Git, Figma; Claude and agent-driven development (ADLC)" />
 
-### Featured
+<p>
+  <a href="https://www.jorgeruanova.com"><img src="./card-portfolio.svg" width="49%" alt="jorgeruanova.com — my portfolio: an interactive journey around a black hole, with its own admin dashboard and backend" /></a>
+  <a href="https://github.com/gioruanova/seminario-final_FastTrack_frontend"><img src="./card-fasttrack.svg" width="49%" alt="FastTrack — final project of my degree: web app, mobile app, backend and landing site" /></a>
+</p>
 
-| Project | What it is |
-| --- | --- |
-| [**jorgeruanova.com**](https://www.jorgeruanova.com) | My portfolio: an interactive Next.js + Three.js site, with its own admin dashboard and backend |
-| [**FastTrack**](https://github.com/gioruanova/seminario-final_FastTrack_frontend) | Final project of my degree: web app, mobile app, backend and [landing site](https://fastrack-cfv.vercel.app) |
-
-### Find me
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-jorgeruanova.com-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://www.jorgeruanova.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ruanovajorge-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ruanovajorge/)
+<p>
+  <a href="https://www.jorgeruanova.com"><img src="./link-portfolio.svg" height="48" alt="Portfolio: jorgeruanova.com" /></a>
+  <a href="https://www.linkedin.com/in/ruanovajorge/"><img src="./link-linkedin.svg" height="48" alt="LinkedIn: ruanovajorge" /></a>
+</p>
