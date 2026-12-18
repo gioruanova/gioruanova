@@ -5,11 +5,7 @@
 <img src="./stack.svg" width="100%" alt="Tech stack: React, Next.js, TypeScript, JavaScript, HTML, CSS, Sass, Tailwind, Electron; C#, .NET, Express, SQL Server, SQLite, Supabase; Azure, Azure DevOps, Cloudflare, Railway, Playwright, Vite, Git, Figma; Claude and agent-driven development (ADLC)" />
 
 <p>
-  <a href="https://www.jorgeruanova.com"><img src="./card-portfolio.svg" width="49%" alt="jorgeruanova.com — my portfolio: an interactive journey around a black hole, with its own admin dashboard and backend" /></a>
-  <a href="https://github.com/gioruanova/seminario-final_FastTrack_frontend"><img src="./card-fasttrack.svg" width="49%" alt="FastTrack — final project of my degree: web app, mobile app, backend and landing site" /></a>
-</p>
-
-<p>
-  <a href="https://www.jorgeruanova.com"><img src="./link-portfolio.svg" height="48" alt="Portfolio: jorgeruanova.com" /></a>
-  <a href="https://www.linkedin.com/in/ruanovajorge/"><img src="./link-linkedin.svg" height="48" alt="LinkedIn: ruanovajorge" /></a>
+  <a href="https://www.jorgeruanova.com"><img src="./card-portfolio.svg" width="32.5%" alt="Portfolio: jorgeruanova.com — my work and my path" /></a>
+  <a href="https://www.jorgeruanova.com/services"><img src="./card-services.svg" width="32.5%" alt="Services: let's build your next project" /></a>
+  <a href="https://www.linkedin.com/in/ruanovajorge/"><img src="./card-linkedin.svg" width="32.5%" alt="LinkedIn: let's connect" /></a>
 </p>
